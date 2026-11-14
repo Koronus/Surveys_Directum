@@ -1,75 +1,28 @@
-# React + TypeScript + Vite
+# Directum Surveys — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Клиентская часть корпоративной платформы для проведения внутренних опросов (в рамках ВКР). 
+Проект реализован в виде SPA (Single Page Application) с использованием React, TypeScript, сборщика Vite и библиотеки компонентов Material UI (MUI).
 
-Currently, two official plugins are available:
+## 🛠 Требования для запуска
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Перед началом работы убедитесь, что на вашем компьютере установлены:
+*   **Node.js** (рекомендуется LTS-версия 18 или выше). Скачать можно с [официального сайта](https://nodejs.org/).
+*   **npm** (устанавливается автоматически вместе с Node.js).
+*   **Git** (для клонирования репозитория).
 
-## React Compiler
+## 🚀 Инструкция по локальному запуску
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. **Клонируйте репозиторий** (или скачайте папку `frontend` и откройте её в терминале):
+   ```bash
+   git clone <ссылка-на-ваш-репозиторий>
+   cd frontend
 
-## Expanding the ESLint configuration
+2. **Установите зависимости:**
+Эта команда скачает все необходимые библиотеки (React, MUI, React Router и др.) в папку node_modules.
+npm install
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+3. **Запустите сервер для разработки:**
+npm run dev
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+4. **Откройте приложение:**
+После запуска в терминале появится ссылка (обычно http://localhost:5173/). Зажмите Ctrl (или Cmd на Mac) и кликните по ней, либо скопируйте в адресную строку браузера.
