@@ -1,20 +1,18 @@
-import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import AddIcon from '@mui/icons-material/Add';
+import DeleteIcon from '@mui/icons-material/Delete';
 import {
   Box,
-  Typography,
   Button,
-  TextField,
-  Paper,
-  MenuItem,
-  Select,
   FormControl,
-  InputLabel,
   IconButton,
-  Divider,
+  MenuItem,
+  Paper,
+  Select,
+  TextField,
+  Typography
 } from '@mui/material';
-import DeleteIcon from '@mui/icons-material/Delete';
-import AddIcon from '@mui/icons-material/Add';
+import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 
 // Типы для нашего конструктора
 interface Option {

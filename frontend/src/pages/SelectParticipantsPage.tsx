@@ -1,4 +1,3 @@
-import React, { useState } from 'react';
 import { mockEmployees } from '../lib/mockData'; 
 import {
   Box,

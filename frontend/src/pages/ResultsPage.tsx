@@ -1,4 +1,3 @@
-import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { mockResults, mockEmployees } from '../lib/mockData';
 import {

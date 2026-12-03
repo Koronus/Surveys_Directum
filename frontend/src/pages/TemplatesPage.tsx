@@ -1,4 +1,3 @@
-import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { mockTemplates } from '../lib/mockData'; // Импортируем данные из lib
 import {
