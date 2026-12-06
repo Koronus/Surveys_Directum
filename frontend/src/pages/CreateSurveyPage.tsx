@@ -105,7 +105,6 @@ export const CreateSurveyPage = () => {
   // Сохранение (в будущем здесь будет запрос к API)
   const handleSave = () => {
     console.log({ title, description, questions });
-    // После сохранения перекидываем на выбор участников
     navigate('/participants');
   };
 
